@@ -1,207 +1,223 @@
 {
   "embed_url": "https://api.yaoyuan.org/embed",
   "description": "Showing the last 7 days of Cloudflare unique visitor geography.",
-  "generated_at": "2026-12-29T02:00:09.091Z",
+  "generated_at": "2026-12-30T02:00:17.479Z",
   "range_days": 7,
-  "total_uniques": 1908,
-  "total_requests": 20293,
+  "total_uniques": 1791,
+  "total_requests": 18886,
   "countries": [
     {
       "name": "United States",
-      "requests": 7409,
-      "share": 36.5
+      "requests": 6447,
+      "share": 34.1
     },
     {
       "name": "France",
-      "requests": 4779,
-      "share": 23.5
+      "requests": 4943,
+      "share": 26.2
     },
     {
       "name": "Netherlands",
-      "requests": 2227,
-      "share": 11
-    },
-    {
-      "name": "Belgium",
-      "requests": 1924,
-      "share": 9.5
+      "requests": 2137,
+      "share": 11.3
     },
     {
       "name": "China",
-      "requests": 1496,
-      "share": 7.4
+      "requests": 1631,
+      "share": 8.6
+    },
+    {
+      "name": "Belgium",
+      "requests": 1504,
+      "share": 8
     },
     {
       "name": "Brazil",
-      "requests": 1098,
+      "requests": 1025,
       "share": 5.4
     },
     {
       "name": "Indonesia",
-      "requests": 757,
-      "share": 3.7
+      "requests": 643,
+      "share": 3.4
     },
     {
       "name": "New Zealand",
-      "requests": 603,
-      "share": 3
+      "requests": 556,
+      "share": 2.9
     }
   ],
   "map_countries": [
     {
       "name": "United States",
-      "requests": 7409
+      "requests": 6447
     },
     {
       "name": "France",
-      "requests": 4779
+      "requests": 4943
     },
     {
       "name": "Netherlands",
-      "requests": 2227
-    },
-    {
-      "name": "Belgium",
-      "requests": 1924
+      "requests": 2137
     },
     {
       "name": "China",
-      "requests": 1496
+      "requests": 1631
+    },
+    {
+      "name": "Belgium",
+      "requests": 1504
     },
     {
       "name": "Brazil",
-      "requests": 1098
+      "requests": 1025
     },
     {
       "name": "Indonesia",
-      "requests": 757
+      "requests": 643
     },
     {
       "name": "New Zealand",
-      "requests": 603
+      "requests": 556
+    },
+    {
+      "name": "Singapore",
+      "requests": 490
     },
     {
       "name": "Switzerland",
       "requests": 408
     },
     {
-      "name": "Singapore",
-      "requests": 394
-    },
-    {
       "name": "Australia",
-      "requests": 368
+      "requests": 366
     },
     {
       "name": "Germany",
-      "requests": 305
+      "requests": 266
     },
     {
       "name": "Canada",
-      "requests": 231
-    },
-    {
-      "name": "Japan",
-      "requests": 111
+      "requests": 233
     },
     {
       "name": "United Kingdom",
-      "requests": 68
+      "requests": 102
+    },
+    {
+      "name": "Thailand",
+      "requests": 93
+    },
+    {
+      "name": "Italy",
+      "requests": 78
     },
     {
       "name": "Finland",
-      "requests": 57
+      "requests": 67
     },
     {
       "name": "Russia",
-      "requests": 42
+      "requests": 50
+    },
+    {
+      "name": "Malaysia",
+      "requests": 49
+    },
+    {
+      "name": "India",
+      "requests": 47
+    },
+    {
+      "name": "Sweden",
+      "requests": 46
     },
     {
       "name": "Poland",
       "requests": 41
     },
     {
-      "name": "Malaysia",
-      "requests": 38
-    },
-    {
-      "name": "India",
+      "name": "Ireland",
       "requests": 36
     },
     {
-      "name": "Sweden",
-      "requests": 34
-    },
-    {
-      "name": "Ireland",
+      "name": "Bangladesh",
       "requests": 33
     },
     {
-      "name": "Bangladesh",
-      "requests": 28
-    },
-    {
-      "name": "Italy",
-      "requests": 28
-    },
-    {
       "name": "Vietnam",
-      "requests": 25
+      "requests": 27
+    },
+    {
+      "name": "Japan",
+      "requests": 27
     },
     {
       "name": "Argentina",
-      "requests": 22
+      "requests": 25
     },
     {
       "name": "Austria",
       "requests": 20
     },
     {
-      "name": "Pakistan",
-      "requests": 14
+      "name": "South Africa",
+      "requests": 17
     },
     {
       "name": "Mexico",
-      "requests": 14
+      "requests": 17
     },
     {
-      "name": "South Africa",
-      "requests": 14
+      "name": "Pakistan",
+      "requests": 15
     },
     {
       "name": "South Korea",
-      "requests": 12
+      "requests": 15
     },
     {
       "name": "United Arab Emirates",
-      "requests": 11
+      "requests": 13
+    },
+    {
+      "name": "Chile",
+      "requests": 12
+    },
+    {
+      "name": "Ukraine",
+      "requests": 9
     },
     {
       "name": "Spain",
       "requests": 8
     },
     {
+      "name": "Colombia",
+      "requests": 7
+    },
+    {
       "name": "Turkey",
       "requests": 7
     },
     {
-      "name": "Ukraine",
-      "requests": 7
-    },
-    {
-      "name": "Chile",
+      "name": "Kenya",
       "requests": 6
     },
     {
-      "name": "Kenya",
-      "requests": 5
+      "name": "Saudi Arabia",
+      "requests": 4
     },
     {
-      "name": "Colombia",
+      "name": "Israel",
       "requests": 3
     },
     {
-      "name": "Saudi Arabia",
+      "name": "Nigeria",
+      "requests": 3
+    },
+    {
+      "name": "Romania",
       "requests": 3
     },
     {
@@ -211,18 +227,6 @@
     {
       "name": "Philippines",
       "requests": 3
-    },
-    {
-      "name": "Romania",
-      "requests": 2
-    },
-    {
-      "name": "Nigeria",
-      "requests": 2
-    },
-    {
-      "name": "Israel",
-      "requests": 1
     },
     {
       "name": "Egypt",
